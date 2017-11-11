@@ -3,6 +3,9 @@ As explained in the README.md, the TPC Object Container makes use of the Pandora
 All of the 'Getter' functions listed here also have corresponding 'Setter' functions.
 
 ```c++
+void AddParticle (ParticleContainer);
+ParticleContainer GetParticle (int) const;
+
 int RunNumber     () const;
 int SubRunNumber  () const;
 int EventNumber   () const;
