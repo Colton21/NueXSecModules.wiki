@@ -1,6 +1,6 @@
 As explained in the README.md, the TPC Object Container makes use of the Pandora hierarchy for grouping PFParticles together in a candidate neutrino object.
 
-All of the 'Getter' functions listed here also have corresponding 'Setter' functions.
+All of the 'Getter' functions listed here also have corresponding 'Setter' functions. To access the "Setter" function, simply append "Set" to the beginning of any of the functions (aside from `GetParticle` and `AddParticle`).
 
 ```c++
 void AddParticle (ParticleContainer);
