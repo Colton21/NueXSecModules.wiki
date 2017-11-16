@@ -68,5 +68,9 @@ int NumMatchedHitsU () const;
 int NumMatchedHitsV () const;
 int NumMatchedHitsW () const;
 
+//this helps us get a feeling of the TPC Object's topology that we reconstruct
+int NPfPTracks  () const;
+int NPfPShowers () const
+
 
 ```
